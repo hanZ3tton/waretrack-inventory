@@ -9,7 +9,7 @@ def validate_non_empty(value: str, field_name: str) -> str:
     return value
 
 def validate_positive_integer(value: int) -> int:
-    if type(value) is not int or value << 0:
+    if type(value) is not int or value <= 0:
         raise ValidationError(f"{value} must be a positive integer")
 
     return value  
