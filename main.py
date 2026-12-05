@@ -1,6 +1,8 @@
 from rich.console import Console
+from waretrack.models import location
 from waretrack.models.product import Product
 from waretrack.models.transaction import StockIn, StockOut
+from waretrack.models.location import WarehouseLocation
 
 console = Console()
 
@@ -15,14 +17,23 @@ def main():
         minimum_stock=10,
     )
 
-    transactions = [
-        StockIn(product_sku="1234567", quantity=10),
-        StockOut(product_sku="1234567", quantity=5),
-        StockIn(product_sku="1234567", quantity=20)
-    ] 
+    location = WarehouseLocation(
+        location_id="WH-101",
+        name="Rak A",
+        capacity=100,
+    )
 
-    for transaction in transactions:
-        print(transaction.stock_change())
+    console.print(location.location_id)
+    console.print(location.can_store(60,30))
+
+    # transactions = [
+    #     StockIn(product_sku="1234567", quantity=10),
+    #     StockOut(product_sku="1234567", quantity=5),
+    #     StockIn(product_sku="1234567", quantity=20)
+    # ] 
+
+    # for transaction in transactions:
+    #     print(transaction.stock_change())
 
 if __name__ == "__main__":
     main()
