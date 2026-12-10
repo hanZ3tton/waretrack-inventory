@@ -1,0 +1,11 @@
+sku,name,category,unit_price,minimum_stock
+PRD-001,Mechanical Keyboard,Electronics,350000,10
+PRD-002,Wireless Mouse,Electronics,125000,10
+PRD-003,LED Monitor,Electronics,1800000,5
+PRD-004,USB-C Cable,Accessories,35000,20
+PRD-005,Laptop Stand,Accessories,150000,5
+PRD-006,Headset,Electronics,275000,10
+PRD-007,Notebook,Office Supplies,25000,20
+PRD-008,Pen Set,Office Supplies,15000,30
+PRD-009,Mouse Pad,Accessories,45000,10
+PRD-010,Web Camera,Electronics,450000,5
